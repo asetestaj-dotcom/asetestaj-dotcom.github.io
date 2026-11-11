@@ -128,6 +128,12 @@ a{color:inherit}
 .final .btn.primary{color:var(--accent-ink);border-color:var(--accent)}
 .final small{font:400 12px var(--mono);opacity:.6;letter-spacing:.04em}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.editorial{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.editorial figure{margin:0;min-width:0}
+.editorial img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:3px;border:1px solid var(--line);max-width:100%}
+.editorial .ed-main{grid-column:span 2;grid-row:span 2}
+.editorial .ed-main img{height:100%;aspect-ratio:auto}
+@media (max-width:640px){.editorial{grid-template-columns:repeat(2,minmax(0,1fr))}.editorial .ed-main{grid-row:auto}.editorial .ed-main img{aspect-ratio:3/4}}
 </style>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}:root{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}</style>
 </head>
@@ -142,7 +148,7 @@ a{color:inherit}
   <section class="hero">
     <span class="label">AI-видео · дизайн · Казахстан</span>
     <h1>От идеи до <em>кинематографичного</em> кадра</h1>
-    <p class="lead">Делаю рекламные ролики, мультфильмы и фирменный стиль с помощью искусственного интеллекта. Без съёмочной группы, без студии и без актёров. Музыку к роликам пишу сама.</p>
+    <p class="lead">Делаю рекламные ролики, fashion-фото, мультфильмы и фирменный стиль с помощью искусственного интеллекта. Без съёмочной группы, без студии и без актёров. Музыку к роликам пишу сама.</p>
     <div class="cta">
       <a class="btn primary" href="https://ig.me/m/yakhshilikova" target="_blank" rel="noopener">Заказать в Direct →</a>
       <a class="btn" href="#prices">Услуги и цены</a>
@@ -209,11 +215,28 @@ a{color:inherit}
     </div>
   </article>
 
+  <!-- Case Fashion -->
+  <article class="case">
+    <div class="case-head">
+      <span class="label">Сцена 3 · fashion-фото</span>
+      <h3>FOREST NOIR · фотосессия в стиле журнала</h3>
+      <p class="lead">Editorial-съёмка без студии, фотографа и модели: обложка журнала и серия кадров в одной истории. Чёрный мех, лаймовый шёлк, отельный коридор и кожаный диван — каждый кадр собран на ИИ.</p>
+      <div class="tags"><span>обложка журнала</span><span>editorial</span><span>3:4</span><span>для бренда или блога</span></div>
+    </div>
+    <div class="editorial">
+      <figure class="ed-main"><img src="forest1.jpg" alt="Обложка журнала FOREST NOIR: девушка в чёрной шубе и лаймовом платье идёт по коридору" loading="lazy"></figure>
+      <figure><img src="forest2.jpg" alt="Портрет девушки в чёрной шубе на кожаном диване" loading="lazy"></figure>
+      <figure><img src="forest3.jpg" alt="Девушка в лаймовом атласном платье и чёрной шубе сидит на диване" loading="lazy"></figure>
+      <figure><img src="forest4.jpg" alt="Девушка полулёжа на кожаном диване в шубе и платье" loading="lazy"></figure>
+      <figure><img src="forest5.jpg" alt="Крупный план: рука с кольцом на меховом воротнике" loading="lazy"></figure>
+    </div>
+  </article>
+
   <!-- Case 3 -->
   <article class="case">
     <div class="text-case">
       <div class="case-head">
-        <span class="label">Сцена 3 · мультфильм на заказ</span>
+        <span class="label">Сцена 4 · мультфильм на заказ</span>
         <h3>Мультфильм на первый день рождения</h3>
         <p class="lead">Трёхминутный мультфильм в стиле Pixar для праздника годовалой дочки клиентки. Героиня — сама именинница, история рассказана на казахском языке, мультфильм показали гостям на большом LED-экране.</p>
       </div>
@@ -229,7 +252,7 @@ a{color:inherit}
   <!-- Case 4 -->
   <article class="case">
     <div class="case-head">
-      <span class="label">Сцена 4 · авторский проект</span>
+      <span class="label">Сцена 5 · авторский проект</span>
       <h3>«Иконы моды»</h3>
       <p class="lead">Мой анимационный сериал об истории моды. Эпизод про Аллу Ильчун, музу Кристиана Диора с казахскими корнями, набрал 269 тысяч просмотров. Его заметили Куралай Нуркадилова, первый дизайнер Казахстана, и Берлин Иришев, автор книги об Алле.</p>
     </div>
@@ -243,6 +266,7 @@ a{color:inherit}
     <div class="price">
       <div class="row"><h3>Рекламный рилс, 15 секунд</h3><span class="cost">от 60 000 ₸</span><p>Сценарий, генерация, монтаж, музыка. Стоимость генерации уже включена. Для Instagram, TikTok и YouTube.</p></div>
       <div class="row"><h3>Логотип и фирменный стиль</h3><span class="cost">30 000 ₸</span><p>Полный пакет: логотип, палитра, визитки, сертификаты, упаковка. Макеты готовы для печати в типографии.</p></div>
+      <div class="row"><h3>Fashion-фото на ИИ</h3><span class="cost">7 000 ₸ / фото</span><p>Кадры в стиле журнальной съёмки: обложка, портреты, детали образа. Для бренда одежды, личного блога или подарка.</p></div>
       <div class="row"><h3>Сайт для записи клиентов</h3><span class="cost">30 000 ₸</span><p>Одностраничный сайт: услуги, цены, адреса и запись в WhatsApp.</p></div>
       <div class="row"><h3>Мультфильм или love story</h3><span class="cost ask">по запросу</span><p>Подарок на день рождения, свадьбу или годовщину. Персонажи похожи на ваших близких, озвучка на русском или казахском.</p></div>
     </div>
