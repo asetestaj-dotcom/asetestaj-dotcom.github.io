@@ -134,6 +134,7 @@ a{color:inherit}
 .editorial .ed-main{grid-column:span 2;grid-row:span 2}
 .editorial .ed-main img{height:100%;aspect-ratio:auto}
 @media (max-width:640px){.editorial{grid-template-columns:repeat(2,minmax(0,1fr))}.editorial .ed-main{grid-row:auto}.editorial .ed-main img{aspect-ratio:3/4}}
+.film .reel video{aspect-ratio:16/9;border-radius:3px}
 </style>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}:root{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}</style>
 </head>
@@ -164,10 +165,26 @@ a{color:inherit}
 <div class="wrap" id="works">
   <div class="scene"><span class="label">Работы</span><h2>Что я уже сделала</h2></div>
 
+  <!-- Case Вьюга -->
+  <article class="case">
+    <div class="case-head">
+      <span class="label">Сцена 1 · авторский фильм</span>
+      <h3>«Вьюга»</h3>
+      <p class="lead">Может ли клетка быть домом? Короткий фильм о белой медведице: он начинается бегом по льдам Арктики, а правда открывается только в конце. Идея и режиссура мои, все кадры созданы с помощью ИИ.</p>
+      <div class="tags"><span>короткометражка</span><span>16:9</span><span>голос диктора</span><span>титры</span></div>
+    </div>
+    <div class="strip film">
+      <figure class="reel" style="margin:0">
+        <video src="vyuga.mp4" poster="vyuga.jpg" controls playsinline preload="metadata" aria-label="Фильм «Вьюга»"></video>
+        <figcaption class="tc"><span>ФИЛЬМ</span><span>01:07</span></figcaption>
+      </figure>
+    </div>
+  </article>
+
   <!-- Case 1 -->
   <article class="case">
     <div class="case-head">
-      <span class="label">Сцена 1 · реклама продукта</span>
+      <span class="label">Сцена 2 · реклама продукта</span>
       <h3>Сливочное масло «Сергеевское»</h3>
       <p class="lead">Три рекламных рилса для бренда EcoMol: семейное застолье с баурсаками, уютная кухня, масло на сковороде и в тесте. Все кадры сгенерированы ИИ, музыка и озвучка мои.</p>
       <div class="tags"><span>3 рилса</span><span>9:16</span><span>музыка</span><span>озвучка</span><span>Instagram · TikTok</span></div>
@@ -193,7 +210,7 @@ a{color:inherit}
   <!-- Case 2 -->
   <article class="case">
     <div class="case-head">
-      <span class="label">Сцена 2 · брендинг и сайт</span>
+      <span class="label">Сцена 3 · брендинг и сайт</span>
       <h3>TOLGANAY · перманентный макияж</h3>
       <p class="lead">Логотип и полный фирменный стиль для мастера перманентного макияжа из Караганды и Темиртау: палитра, визитка, подарочный сертификат, карточка ухода, фирменный пакет и учебные сертификаты. Все макеты подготовлены для печати в типографии.</p>
       <div class="tags"><span>логотип</span><span>фирменный стиль</span><span>полиграфия</span><span>сайт для записи</span></div>
@@ -218,7 +235,7 @@ a{color:inherit}
   <!-- Case Fashion -->
   <article class="case">
     <div class="case-head">
-      <span class="label">Сцена 3 · fashion-фото</span>
+      <span class="label">Сцена 4 · fashion-фото</span>
       <h3>FOREST NOIR · фотосессия в стиле журнала</h3>
       <p class="lead">Editorial-съёмка без студии, фотографа и модели: обложка журнала и серия кадров в одной истории. Чёрный мех, лаймовый шёлк, отельный коридор и кожаный диван — каждый кадр собран на ИИ.</p>
       <div class="tags"><span>обложка журнала</span><span>editorial</span><span>3:4</span><span>для бренда или блога</span></div>
@@ -236,7 +253,7 @@ a{color:inherit}
   <article class="case">
     <div class="text-case">
       <div class="case-head">
-        <span class="label">Сцена 4 · мультфильм на заказ</span>
+        <span class="label">Сцена 5 · мультфильм на заказ</span>
         <h3>Мультфильм на первый день рождения</h3>
         <p class="lead">Трёхминутный мультфильм в стиле Pixar для праздника годовалой дочки клиентки. Героиня — сама именинница, история рассказана на казахском языке, мультфильм показали гостям на большом LED-экране.</p>
       </div>
@@ -252,7 +269,7 @@ a{color:inherit}
   <!-- Case 4 -->
   <article class="case">
     <div class="case-head">
-      <span class="label">Сцена 5 · авторский проект</span>
+      <span class="label">Сцена 6 · авторский проект</span>
       <h3>«Иконы моды»</h3>
       <p class="lead">Мой анимационный сериал об истории моды. Эпизод про Аллу Ильчун, музу Кристиана Диора с казахскими корнями, набрал 269 тысяч просмотров. Его заметили Куралай Нуркадилова, первый дизайнер Казахстана, и Берлин Иришев, автор книги об Алле.</p>
     </div>
